@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+src-tauri/target/
+
+# Local secrets and config
+.env
+.env.*
+config.json
+*.local
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
