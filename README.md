@@ -1,6 +1,16 @@
-# SteamDrop Hub
+<p align="center">
+  <img src="src-tauri/icons/128x128.png" alt="SteamDrop Hub logo" width="84" />
+</p>
 
-Minimal desktop app built with Tauri, Rust, React, and TypeScript to track remaining Steam trading card drops.
+<h1 align="center">SteamDrop Hub</h1>
+
+<p align="center">
+  Minimal desktop app built with Tauri, Rust, React, and TypeScript to track remaining Steam trading card drops.
+</p>
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="SteamDrop Hub screenshot" width="100%" />
+</p>
 
 ## Features
 
